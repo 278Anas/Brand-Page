@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body{
+   font-family: "Poppins", sans-serif;
+
+}.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5px;
+ 
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.navlink {
+  display: flex;
+  gap: 2rem;
+}
+.navlink a {
+  text-decoration: none;
+  font-size: 16px;
+  color: black;
+}
+.login{
+    display: flex;
+    align-items: center;
+
+}
+.btn_login{
+    background-color: rgb(41, 193, 240);
+    border: none;
+    font-size: 18px;
+    color: aliceblue;
+    padding:5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 10px;
+    
+}
+.hero{
+    display: flex;
+    align-items: center;
+   justify-content: center;
+   margin-left: 4rem;
+   margin-right: 4rem;
+}
+.hero_title{
+   font-size: 70px;
+   font-weight: 1000;
+   line-height: 1.1;
+}
+
+.btn_section{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.btn1{
+    font-size: 20px;
+    font-weight: 500;
+    padding: 5px;
+    color: #eee;
+    background-color: rgb(236, 30, 30);
+    border: none;
+}
+.btn2{
+    font-size: 20px;
+    font-weight: 500;
+    padding: 5px;
+    color: #524a4a;
+    background-color: rgb(232, 227, 227);
+    border: 1px solid #524a4a ;
+}
